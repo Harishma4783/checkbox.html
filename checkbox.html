@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accessible Contact Form</title>
+</head>
+
+<body>
+
+    <header>
+        <h1>Contact Us</h1>
+        <p>Please fill out the form below.</p>
+    </header>
+
+    <main>
+
+        <form action="#" method="post">
+
+            <!-- Name -->
+            <section>
+
+                <label for="fullname">
+                    Full Name:
+                </label>
+
+                <br>
+
+                <input type="text"
+                       id="fullname"
+                       name="fullname"
+                       placeholder="Enter your name"
+                       required>
+
+            </section>
+
+            <br>
+
+            <!-- Email -->
+            <section>
+
+                <label for="email">
+                    Email Address:
+                </label>
+
+                <br>
+
+                <input type="email"
+                       id="email"
+                       name="email"
+                       placeholder="Enter your email"
+                       required>
+
+            </section>
+
+            <br>
+
+            <!-- Phone -->
+            <section>
+
+                <label for="phone">
+                    Phone Number:
+                </label>
+
+                <br>
+
+                <input type="tel"
+                       id="phone"
+                       name="phone"
+                       placeholder="Enter your phone number">
+
+            </section>
+
+            <br>
+
+            <!-- Dropdown -->
+            <section>
+
+                <label for="department">
+                    Select Department:
+                </label>
+
+                <br>
+
+                <select id="department" name="department">
+
+                    <option value="">
+                        -- Choose an Option --
+                    </option>
+
+                    <option value="support">
+                        Customer Support
+                    </option>
+
+                    <option value="sales">
+                        Sales
+                    </option>
+
+                    <option value="technical">
+                        Technical Team
+                    </option>
+
+                </select>
+
+            </section>
+
+            <br>
+
+            <!-- Radio Buttons -->
+            <section>
+
+                <fieldset>
+
+                    <legend>
+                        Preferred Contact Method
+                    </legend>
+
+                    <input type="radio"
+                           id="email-contact"
+                           name="contact-method"
+                           value="email">
+
+                    <label for="email-contact">
+                        Email
+                    </label>
+
+                    <br>
+
+                    <input type="radio"
+                           id="phone-contact"
+                           name="contact-method"
+                           value="phone">
+
+                    <label for="phone-contact">
+                        Phone
+                    </label>
+
+                </fieldset>
+
+            </section>
+
+            <br>
+
+            <!-- Message -->
+            <section>
+
+                <label for="message">
+                    Message:
+                </label>
+
+                <br>
+
+                <textarea id="message"
+                          name="message"
+                          rows="5"
+                          cols="30"
+                          placeholder="Write your message here">
+                </textarea>
+
+            </section>
+
+            <br>
+
+            <!-- Checkbox -->
+            <section>
+
+                <input type="checkbox"
+                       id="terms"
+                       name="terms"
+                       required>
+
+                <label for="terms">
+                    I agree to the Terms and Conditions
+                </label>
+
+            </section>
+
+            <br>
+
+            <!-- Submit Button -->
+            <section>
+
+                <button type="submit">
+                    Submit Form
+                </button>
+
+            </section>
+
+        </form>
+
+    </main>
+
+    <footer>
+
+        <p>
+            © 2026 Contact Form Example
+        </p>
+
+    </footer>
+
+</body>
+
+</html>
